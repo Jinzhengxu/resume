@@ -94,4 +94,4 @@ GitHub：[Jinzhengxu/poker-table](https://github.com/Jinzhengxu/poker-table)，4
 ## 竞赛获奖
 
 - ACM/ICPC 国际大学生程序设计竞赛区域赛银牌，东亚区决赛荣誉提名（2018）
-- 明尼苏达大学优秀毕业生院长名单（Dean's List）（2020 – 2022）
+- 明尼苏达大学优秀毕业生院长名单（Dean's List）
